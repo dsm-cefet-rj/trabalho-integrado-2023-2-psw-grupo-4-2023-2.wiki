@@ -1,12 +1,16 @@
-# Matriz CRUD
-| Entidade          | funcionalidade | funcionalidade |
-| ----              | ----    |--------|
-| 1     | C       |        |
-| 2       | R       |        |
-| 3 | U       |        |
-| 4   | D       |        |
-| 5      |         | C      |
-|6         |         | R      |
+# Matriz Perfil X funcionalidade
+| Casos de uso         | Livro   | Leitura | Autor | Gênero  |
+| ---------------------| --------| --------|-------| --------|
+| Manter livro         | CRUD    |         | R     | R       |
+| Manter listas        | R       |         |       |         | 
+| Adicionar livro      | R       |         |       |         |  
+| Remover livro        | R       |         |       |         | 
+| Manter leitura       |         | CRUD    |       |         |
+| Adicionar autor      |         |         | C     |         |
+| Adicionar gênero     |         |         |       | C       |
+| Relatório do usuário | R       | R       |       |         |
+| Pesquisar livro      | R       |         | R     | R       |
+| Ler livro            | R       | CU      |       |         |
 
 # Matriz Perfil X funcionalidade
 | Funcionalidade       | Usuário | Administrador |
