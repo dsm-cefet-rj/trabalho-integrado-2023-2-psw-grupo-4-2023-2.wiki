@@ -1,4 +1,4 @@
-# Matriz Perfil X funcionalidade
+# Matriz Matriz CRUD
 | Casos de uso         | Livro   | Leitura | Autor | Gênero  |
 | ---------------------| --------| --------|-------| --------|
 | Manter livro         | CRUD    |         | R     | R       |
@@ -10,11 +10,11 @@
 | Adicionar gênero     |         |         |       | C       |
 | Relatório do usuário | R       | R       |       |         |
 | Pesquisar livro      | R       |         | R     | R       |
-| Ler livro            | R       | CU      |       |         |
+| Ler livro            | R       | CRU     |       |         |
 
-# Matriz Perfil X funcionalidade
+# Matriz Perfil X Funcionalidade
 | Funcionalidade       | Usuário | Administrador |
-| ---                  | -----   | ----          |
+| -------------------- | ------- | ------------- |
 | Manter livro         |         |       X       |
 | Manter listas        |    X    |               | 
 | Adicionar livro      |         |       X       |  
