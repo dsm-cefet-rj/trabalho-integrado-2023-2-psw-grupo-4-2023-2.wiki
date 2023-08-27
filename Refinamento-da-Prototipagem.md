@@ -26,12 +26,17 @@
 | Pesquisar livro      |    X    |               |
 | Ler livro            |    X    |               |
 
-# Priorização das funcionalidades 
-*  Busca e visualização de livros.
-*  Aluguel de livros.
-*  Cadastro de leitores.
-*  Registro de leitura.
-*  Cadastro de autores.
+# Priorização das funcionalidades
+1.  Ler livro  
+2.  Manter leitura  
+3.  Pesquisar livro  
+4.  Manter listas  
+5.  Adicionar livro  
+6.  Remover livro  
+7.  Manter livro  
+8.  Adicionar autor  
+9.  Adicionar gênero  
+10. Relatório do usuário  
 
 # Responsabilidades por Entidade/Funcionalidade 
 * Livro - Responsável: Renan 
