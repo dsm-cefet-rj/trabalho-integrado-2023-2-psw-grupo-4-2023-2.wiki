@@ -9,16 +9,18 @@
 |6         |         | R      |
 
 # Matriz Perfil X funcionalidade
-| Funcionalidade    | Leitor | Autor | Gênero|
-| ---               | -----    | ----      |  -----       | 
-| 1     |    X     |           |  X           | 
-| 2      |    X     |           |  X           | 
-| 3 |    X     |           |  X           | 
-| 4   |    X     |           |  X           | 
-| 5     |          |    X      |  X           | 
-|6         |          |    X      |  X           | 
-|7   |          |    X      |  X           | 
-|8     |          |    X      |  X           |
+| Funcionalidade       | Usuário | Administrador |
+| ---                  | -----   | ----          |
+| Manter livro         |         |       X       |
+| Manter listas        |    X    |               | 
+| Adicionar livro      |         |       X       |  
+| Remover livro        |         |       X       | 
+| Manter leitura       |    X    |               |
+| Adicionar autor      |         |       X       |
+| Adicionar gênero     |         |       X       | 
+| Relatório do usuário |    X    |               |
+| Pesquisar livro      |    X    |               |
+| Ler livro            |    X    |               |
 
 # Priorização das funcionalidades 
 *  Busca e visualização de livros.
@@ -27,9 +29,10 @@
 *  Registro de leitura.
 *  Cadastro de autores.
 
-# Responsabilidades por Entidade/Funcionalidade
-* Busca e visualização de livros - Responsável:
-* Aluguel de livros - Responsável: 
-* Registro de leitura - Responsável: 
+# Responsabilidades por Entidade/Funcionalidade 
+* Livro - Responsável: Renan 
+* Autor e Gênero - Responsável: Davi 
+* Leitura - Responsável: Ana 
+* Leitor - Responsável: Thiago 
 
 
