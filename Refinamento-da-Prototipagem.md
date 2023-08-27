@@ -6,8 +6,8 @@
 *  Cadastro de autores.
 
 # Responsabilidades por Entidade/Funcionalidade
-•	Busca e visualização de livros - Responsável:
-•	Aluguel de livros - Responsável: 
-•	Registro de leitura - Responsável: 
+* Busca e visualização de livros - Responsável:
+* Aluguel de livros - Responsável: 
+* Registro de leitura - Responsável: 
 
 
