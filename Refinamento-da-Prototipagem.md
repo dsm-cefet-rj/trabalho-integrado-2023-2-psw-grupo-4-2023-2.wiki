@@ -8,6 +8,17 @@
 | 5      |         | C      |
 |6         |         | R      |
 
+# Matriz Perfil X funcionalidade
+| Funcionalidade    | Leitor | Autor | Gênero|
+| ---               | -----    | ----      |  -----       | 
+| 1     |    X     |           |  X           | 
+| 2      |    X     |           |  X           | 
+| 3 |    X     |           |  X           | 
+| 4   |    X     |           |  X           | 
+| 5     |          |    X      |  X           | 
+|6         |          |    X      |  X           | 
+|7   |          |    X      |  X           | 
+|8     |          |    X      |  X           |
 
 # Priorização das funcionalidades 
 *  Busca e visualização de livros.
