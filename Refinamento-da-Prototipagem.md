@@ -1,3 +1,14 @@
+# Matriz CRUD
+| Entidade          | funcionalidade | funcionalidade |
+| ----              | ----    |--------|
+| 1     | C       |        |
+| 2       | R       |        |
+| 3 | U       |        |
+| 4   | D       |        |
+| 5      |         | C      |
+|6         |         | R      |
+
+
 # Priorização das funcionalidades 
 *  Busca e visualização de livros.
 *  Aluguel de livros.
