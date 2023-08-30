@@ -1,11 +1,13 @@
 # Matriz Matriz CRUD
 | Casos de uso           | Livro   | Leitura | Leitor | Lista   |
 | -----------------------| --------| --------|--------| --------|
-| Manter livro           | CRUD    |         | R      |         |
+| Manter livro           | CRUD    |         |        |         |
 | Manter listas          | R       |         |        | R       | 
 | Adicionar livro (Lista)| R       |         |        | C       |  
 | Remover livro (Lista)  | R       |         |        | D       | 
 | Manter leitura         |         | CRUD    |        |         |
+| Adicionar autor        |         |         |        |         |
+| Adicionar gênero       |         |         |        |         |
 | Relatório do usuário   | R       | R       | R      |         |
 | Pesquisar livro        | R       |         | R      | R       |
 | Ler livro              | R       | CRU     | R      | R       |
