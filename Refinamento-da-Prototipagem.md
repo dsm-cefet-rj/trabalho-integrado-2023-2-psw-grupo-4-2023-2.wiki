@@ -1,30 +1,30 @@
 # Matriz Matriz CRUD
-| Casos de uso         | Livro   | Leitura | Autor | Gênero  |
-| ---------------------| --------| --------|-------| --------|
-| Manter livro         | CRUD    |         | R     | R       |
-| Manter listas        | R       |         |       |         | 
-| Adicionar livro      | R       |         |       |         |  
-| Remover livro        | R       |         |       |         | 
-| Manter leitura       |         | CRUD    |       |         |
-| Adicionar autor      |         |         | C     |         |
-| Adicionar gênero     |         |         |       | C       |
-| Relatório do usuário | R       | R       |       |         |
-| Pesquisar livro      | R       |         | R     | R       |
-| Ler livro            | R       | CRU     |       |         |
+| Casos de uso           | Livro   | Leitura | Autor | Lista   |
+| -----------------------| --------| --------|-------| --------|
+| Manter livro           | CRUD    |         | R     |         |
+| Manter listas          | R       |         |       | R       | 
+| Adicionar livro (Lista)| R       |         |       | C       |  
+| Remover livro (Lista)  | R       |         |       | D       | 
+| Manter leitura         |         | CRUD    |       |         |
+| Adicionar autor        |         |         | C     |         |
+| Adicionar gênero       |         |         |       |         |
+| Relatório do usuário   | R       | R       |       |         |
+| Pesquisar livro        | R       |         | R     | R       |
+| Ler livro              | R       | CRU     |       | R       |
 
 # Matriz Perfil X Funcionalidade
 | Funcionalidade       | Usuário | Administrador |
 | -------------------- | ------- | ------------- |
 | Manter livro         |         |       X       |
-| Manter listas        |    X    |               | 
+| Manter listas        |    X    |       X       | 
 | Adicionar livro      |         |       X       |  
 | Remover livro        |         |       X       | 
-| Manter leitura       |    X    |               |
+| Manter leitura       |    X    |       X       |
 | Adicionar autor      |         |       X       |
 | Adicionar gênero     |         |       X       | 
-| Relatório do usuário |    X    |               |
-| Pesquisar livro      |    X    |               |
-| Ler livro            |    X    |               |
+| Relatório do usuário |    X    |       X       |
+| Pesquisar livro      |    X    |       X       |
+| Ler livro            |    X    |       X       |
 
 # Priorização das funcionalidades
 1.  Ler livro  
@@ -40,8 +40,8 @@
 
 # Responsabilidades por Entidade/Funcionalidade 
 * Livro - Responsável: Renan 
-* Autor e Gênero - Responsável: Davi 
+* Lista - Responsável: Davi 
 * Leitura - Responsável: Ana 
-* Leitor - Responsável: Thiago 
+* Leitor/autor - Responsável: Thiago 
 
 
