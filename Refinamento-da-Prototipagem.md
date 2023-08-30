@@ -2,9 +2,9 @@
 | Casos de uso           | Livro   | Leitura | Leitor | Lista   |
 | -----------------------| --------| --------|--------| --------|
 | Manter livro           | CRUD    |         |        |         |
-| Manter listas          | R       |         |        | R       | 
-| Adicionar livro (Lista)| R       |         |        | C       |  
-| Remover livro (Lista)  | R       |         |        | D       | 
+| Manter listas          | R       |         | RU     | CRUD    | 
+| Adicionar livro (Lista)| R       |         |        | U       |  
+| Remover livro (Lista)  | R       |         |        | U       | 
 | Manter leitura         |         | CRUD    |        |         |
 | Adicionar autor        |         |         |        |         |
 | Adicionar gênero       |         |         |        |         |
