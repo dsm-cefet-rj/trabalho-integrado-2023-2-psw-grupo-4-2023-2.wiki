@@ -1,16 +1,14 @@
 # Matriz Matriz CRUD
-| Casos de uso           | Livro   | Leitura | Leitor/Autor | Lista   |
-| -----------------------| --------| --------|--------------| --------|
-| Manter livro           | CRUD    |         | R            |         |
-| Manter listas          | R       |         |              | R       | 
-| Adicionar livro (Lista)| R       |         |              | C       |  
-| Remover livro (Lista)  | R       |         |              | D       | 
-| Manter leitura         |         | CRUD    |              |         |
-| Adicionar autor        |         |         | C            |         |
-| Adicionar gênero       |         |         |              |         |
-| Relatório do usuário   | R       | R       | R            |         |
-| Pesquisar livro        | R       |         | R            | R       |
-| Ler livro              | R       | CRU     | R            | R       |
+| Casos de uso           | Livro   | Leitura | Leitor | Lista   |
+| -----------------------| --------| --------|--------| --------|
+| Manter livro           | CRUD    |         | R      |         |
+| Manter listas          | R       |         |        | R       | 
+| Adicionar livro (Lista)| R       |         |        | C       |  
+| Remover livro (Lista)  | R       |         |        | D       | 
+| Manter leitura         |         | CRUD    |        |         |
+| Relatório do usuário   | R       | R       | R      |         |
+| Pesquisar livro        | R       |         | R      | R       |
+| Ler livro              | R       | CRU     | R      | R       |
 
 # Matriz Perfil X Funcionalidade
 | Funcionalidade       | Usuário | Administrador |
@@ -42,6 +40,6 @@
 * Livro - Responsável: Renan 
 * Lista - Responsável: Davi 
 * Leitura - Responsável: Ana 
-* Leitor/autor - Responsável: Thiago 
+* Leitor - Responsável: Thiago 
 
 
