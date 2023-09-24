@@ -96,3 +96,9 @@ Levando em consideração os custos de desenvolvimento do projeto e uma margem d
 | 25%    | R$ 16.500,00    | R$ 3.562,50            | R$ 12.937,50       |
 
 # Plano de Qualidade
+
+## Ferramentas
+* Comunicação entre as partes (Microsoft Teams e WhatsApp)
+* Software para a gerencia do projeto (Project Libre)
+* Software para programação (Visual Studio Code)
+* Repositório Online (GitHub)
