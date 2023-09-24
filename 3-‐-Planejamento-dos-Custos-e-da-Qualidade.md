@@ -1,3 +1,89 @@
+# Plano de Custos
+
+| Índice | Tarefa                                                 | Total de Horas | Custo        |
+|:------:|--------------------------------------------------------|----------------|--------------|
+|    -   |                        Leia Mais                       |                |              |
+|    G   | Gerenciamento do Projeto                               |                | R$ 2.850,00  |
+|   G1   | Termo de Abertura                                      |                |              |
+|  G1.1  | Definir escopo macro do projeto                        |       12       | R$ 150,00    |
+|  G1.2  | Definir os principais stakeholder                      |        8       | R$ 100,00    |
+|  G1.3  | Definir o business case                                |       24       | R$ 300,00    |
+|  G1.4  | Definir o cronograma de marcos                         |        8       | R$ 100,00    |
+|  G1.5  | Definir os critérios de aceitação e término do projeto |       16       | R$ 200,00    |
+|   G2   | Planejamento                                           |                |              |
+|  G2.1  | Planejamento do escopo e tempo                         |                |              |
+| G2.1.1 | WBS                                                    |       12       | R$ 150,00    |
+| G2.1.2 | Cronograma                                             |       12       | R$ 150,00    |
+|  G2.2  | Planejamento do custo e qualidade                      |                |              |
+| G2.2.1 | Orçamento do projeto                                   |       12       | R$ 150,00    |
+| G2.2.2 | Plano de Qualidade                                     |        8       | R$ 100,00    |
+|  G2.3  | Planejamento de comunicação e risco                    |                |              |
+| G2.3.1 | Plano de comunicação                                   |        8       | R$ 100,00    |
+| G2.3.2 | Riscos                                                 |        8       | R$ 100,00    |
+|   G3   | Monitoramento e Controle                               |                |              |
+|  G3.1  | Relatório de Andamento 1                               |        6       | R$ 75,00     |
+|  G3.2  | Relatório de Andamento 2                               |        6       | R$ 75,00     |
+|  G3.3  | Relatório de Andamento 3                               |        6       | R$ 75,00     |
+|  G3.4  | Relatório de Andamento 4                               |        6       | R$ 75,00     |
+|  G3.5  | Relatório de Andamento 5                               |        6       | R$ 75,00     |
+|  G3.6  | Relatório de Andamento 6                               |        6       | R$ 75,00     |
+|   G4   | Encerramento do Projeto                                |                |              |
+|  G4.1  | Documentação do Projeto                                |       24       | R$ 300,00    |
+|   G5   | Total de Margem no Cronograma                          |       40       | R$ 500,00    |
+|   E1   | Execução do Projeto                                    |                | R$ 10.350,00 |
+|   E1   | Definição do sistema                                   |                |              |
+|  E1.1  | Levantamento dos Requisitos                            |       12       | R$ 180,00    |
+|  E1.2  | Business Case simplificado                             |        8       | R$ 120,00    |
+|  E1.3  | Definição das entidades e funcionalidades              |        4       | R$ 60,00     |
+|  E1.4  | Definição dos casos de uso                             |        4       | R$ 60,00     |
+|   E2   | Refinamento dos requisitos                             |                |              |
+|  E2.1  | Matriz CRUD                                            |        2       | R$ 30,00     |
+|  E2.2  | Matriz perfil x funcionalidade                         |        2       | R$ 30,00     |
+|   E3   | Front-End                                              |                |              |
+|  E3.1  | Prototipagem                                           |                |              |
+| E3.1.1 | Esboço e Design das Telas                              |       24       | R$ 360,00    |
+| E3.1.2 | Protipagem HTML                                        |       48       | R$ 720,00    |
+| E3.1.3 | Estilização CSS                                        |       48       | R$ 720,00    |
+|  E3.2  | Componentização do Front-end                           |                |              |
+| E3.2.1 | Componentes Gerais (Header, Footer, filtros, etc)      |       40       | R$ 600,00    |
+| E3.2.2 | Listas do acervo (Recomendações, Continue Lendo)       |       24       | R$ 360,00    |
+| E3.2.3 | Listas personalizadas                                  |       16       | R$ 240,00    |
+| E3.2.4 | Configurações e Perfil do Usuário                      |       16       | R$ 240,00    |
+| E3.2.5 | Componentes de Leitura                                 |       24       | R$ 360,00    |
+|  E3.3  | Criação de Rotas                                       |                |              |
+| E3.3.1 | Login                                                  |        4       | R$ 60,00     |
+| E3.3.2 | Cadastro                                               |        4       | R$ 60,00     |
+| E3.3.3 | Início                                                 |        2       | R$ 30,00     |
+| E3.3.4 | Minhas Listas                                          |        2       | R$ 30,00     |
+| E3.3.5 | Acervo                                                 |        2       | R$ 30,00     |
+| E3.3.6 | Continuar Lendo                                        |        2       | R$ 30,00     |
+| E3.3.7 | Leitura                                                |        4       | R$ 60,00     |
+| E3.3.8 | Assinatura                                             |        2       | R$ 30,00     |
+|  E3.4  | Finalização do Front-End                               |                |              |
+| E3.4.1 | Gerenciamento de Estado                                |       24       | R$ 360,00    |
+| E3.4.2 | Gerenciamento de Evento                                |       24       | R$ 360,00    |
+|   E4   | Back-End                                               |                |              |
+|  E4.1  | Desenvolvimento da API                                 |                |              |
+| E4.1.1 | Modelagem da API                                       |       24       | R$ 360,00    |
+| E4.1.2 | Documentação da API                                    |       24       | R$ 360,00    |
+| E4.1.3 | Implementação da API                                   |       40       | R$ 600,00    |
+|  E4.2  | Desenvolvimento do Banco de Dados                      |                |              |
+| E4.2.1 | Modelagem do BD                                        |       32       | R$ 480,00    |
+| E4.2.2 | Implementação do BD                                    |       20       | R$ 300,00    |
+|  E4.3  | Autenticação                                           |                |              |
+| E4.3.1 | Ajustes Frontend e Backend                             |       16       | R$ 240,00    |
+| E4.3.2 | API de autenticação                                    |       16       | R$ 240,00    |
+| E4.3.3 | Integração com o DB                                    |       16       | R$ 240,00    |
+| E4.3.4 | Login e gestão da conta                                |        8       | R$ 120,00    |
+| E4.3.5 | Oauth e CORS (Social Login)                            |        8       | R$ 120,00    |
+| E4.3.6 | Ajustes de segurança                                   |        8       | R$ 120,00    |
+|  E4.4  | Documentação de Testes de Sistema                      |       24       | R$ 360,00    |
+|  E4.5  | Teste e Avaliação                                      |       16       | R$ 240,00    |
+|   E5   | Finalização do Projeto                                 |                |              |
+|  E6.1  | Finalização da Documentação                            |       16       | R$ 240,00    |
+|  E6.2  | Margem do Cronograma                                   |       80       | R$ 1.200,00  |
+|        |                                                        |     Total:     | R$ 13.200,00 |
+
 # Orçamento do projeto
 
 # Plano de Qualidade
