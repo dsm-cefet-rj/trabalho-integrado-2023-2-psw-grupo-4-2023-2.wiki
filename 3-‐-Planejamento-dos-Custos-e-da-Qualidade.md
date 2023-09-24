@@ -97,6 +97,9 @@ Levando em consideração os custos de desenvolvimento do projeto e uma margem d
 
 # Plano de Qualidade
 
+## Objetivo
+ O principal objetivo de qualidade é proporcionar uma experiência de usuário intuitiva e eficiente, assegurando que os clientes possam navegar facilmente, encontrar uma ampla variedade de livros, realizar transações seguras, garantir um desempenho rápido e acessibilidade, além de fornecer um sistema de feedback e suporte eficaz para os usuários. O website também deve buscar constantemente melhorias e inovações para atender às necessidades em constante evolução dos leitores online. 
+
 ## Ferramentas
 * Comunicação entre as partes (Microsoft Teams e WhatsApp)
 * Software para a gerencia do projeto (Project Libre)
