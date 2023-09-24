@@ -178,41 +178,26 @@ Entregar primeiramente as telas Frontend para serem avaliadas. Posteriormente, d
     </tbody>
 </table>
 <h3> Benefícios </h3>
-<ul>
-    <li>
-        Maior acessibilidade: Oferece acesso a um catálogo vasto de livros em qualquer lugar e a qualquer hora, eletronicamente.
-    </li>
-    <li>
-        Melhor experiência  de  compra: O LeiaMais oferecerá promoções exclusivas e recomendações adaptadas ao gosto do usuário e seu feedback.
-    </li>
-    <li>
-        Recomendações personalizadas para o usuário oferecem uma maior chance do usuário se interessar por um livro de gêneros de nicho
-    </li>
-    <li>
-        Alta disponibilidade de diferentes gêneros literários
-    </li>
-    <li>
-        Oferecimento de autopublicação para autores independentes
-    </li>
-    <li>
-        Direcionamento de marketing: Autores poderão promover seus livros se baseando no interesse de leitores
-    </li>
-</ul>
+*Maior acessibilidade: Oferece acesso a um catálogo vasto de livros em qualquer lugar e a qualquer hora, eletronicamente.
+*Melhor experiência  de  compra: O LeiaMais oferecerá promoções exclusivas e recomendações adaptadas ao gosto do usuário e seu feedback.
+*Recomendações personalizadas para o usuário oferecem uma maior chance do usuário se interessar por um livro de gêneros de nicho
+*Alta disponibilidade de diferentes gêneros literários
+*Oferecimento de autopublicação para autores independentes
+*Direcionamento de marketing: Autores poderão promover seus livros se baseando no interesse de leitores
 <h2>
     10. Requisitos de Aprovação do Projeto
 </h2>
-
-> [color=#FF6347] A SER FEITO<br>A SER FEITO
 <p>
-    Além da entrega no prazo especificado, um e-commerce necessita de proteger os dados, logo, é necessário que os dados dos cliente e dos petshops estejam devidamente protegidos. Deverá ser verificado e avaliado o nível de qualidade dos produtos oferecidos pelos petshops.Por mais que o setor de e-commerce de pets ainda não seja dominante no Brasil, deverá ser avaliada a situação do mercado atual.
+    A aceitação do projeto envolve os seguintes critérios: entrega feita dentro do prazo acordado 
+* Entregas dentro do prazo acordado;
+* Dados do cliente mantidos de forma segura;
+* A experiência de usuário para acesso ao acervo é competitiva.
 </p>
 <h2>
     11. Critérios de Término do Projeto
 </h2>
-
-> [color=#FF6347] A SER FEITO<br>A SER FEITO
 <p>
-    Estar com a Plataforma funcional contendo o Frontend e Backend completamente implementado e todos os casos de uso funcionando corretamente. Ao final do projeto deverá ser testado os requisitos do sistema. O PetFast deve obedecer à Lei Geral de Proteção de Dados e garantir que a seguranças das transações feitas na plataforma.
+    O término do projeto pode ser definido como concluído com a finalização da plataforma, com o Front-End e o Back-End implementados e operando corretamente conforme os requisitos do sistema. Sendo entregue com as documentações feitas e assinadas pelas partes interessadas, e tudo dentro do prazo solicitado. Contudo, pode ser definida como cancelado caso não siga as datas de entrega estipuladas ou os integrantes do projeto desistam do mesmo.
 </p>
 
               
