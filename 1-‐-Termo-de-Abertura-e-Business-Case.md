@@ -1,7 +1,7 @@
 
 # LeiaMais - Assinatura de livros digitais
 
-LeiaMais é o projeto realizado pelo grupos de número 5 de Gerência de Projetos de TI e Programação de Software Web do CEFET/RJ. do período 2023-2.
+LeiaMais é o projeto realizado pelos grupos de número 4 de Gerência de Projetos de TI e Programação de Software Web do CEFET/RJ. do período 2023-2.
 
 ## 2. Escopo macro do Projeto
 ### Introdução
