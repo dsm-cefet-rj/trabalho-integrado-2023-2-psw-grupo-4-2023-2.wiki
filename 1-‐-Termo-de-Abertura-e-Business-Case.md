@@ -115,12 +115,12 @@ A partir do fluxo de caixa estimado, calculamos o VPL e o TIR do projeto em fun�
 * Oferecimento de autopublicação para autores independentes
 * Direcionamento de marketing: Autores poderão promover seus livros se baseando no interesse de leitores
 
-## 7. Requisitos de Aprovação do Projeto
+## 7. Critérios de Aprovação do Projeto
 
-* A aceitação do projeto envolve os seguintes critérios: entrega feita dentro do prazo acordado
+A aceitação do projeto envolve os seguintes critérios:
 * Entregas dentro do prazo acordado;
 * Dados do cliente mantidos de forma segura;
-* A experiência de usuário para acesso ao acervo é competitiva.
+* A experiência de usuário para acesso ao acervo é comercialmente competitiva.
 
 ## 8. Critérios de Término do Projeto
 O término do projeto pode ser definido como concluído com a finalização da plataforma, com o Front-End e o Back-End implementados e operando corretamente conforme os requisitos do sistema. Sendo entregue com as documentações feitas e assinadas pelas partes interessadas, e tudo dentro do prazo solicitado. Contudo, pode ser definida como cancelado caso não siga as datas de entrega estipuladas ou os integrantes do projeto desistam do mesmo.
