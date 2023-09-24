@@ -1,6 +1,6 @@
 # Plano de Custos
 
-[Consulte a planilha de plano de custos](https://cefetrjbr-my.sharepoint.com/:x:/r/personal/10643910794_cefet-rj_br/_layouts/15/Doc.aspx?sourcedoc=%7B15622213-1184-4FD8-AE57-57230DFD2947%7D&file=Planejamento%20LeiaMais.xlsx&action=default&mobileredirect=true) para mais detalhes.
+[Consulte a planilha de plano de custos](https://cefetrjbr-my.sharepoint.com/:x:/r/personal/10643910794_cefet-rj_br/_layouts/15/Doc.aspx?sourcedoc=%7B15622213-1184-4FD8-AE57-57230DFD2947%7D&file=Planejamento%20LeiaMais.xlsx&action=default&mobileredirect=true) para mais detalhes e melhor visualização.
 
 | Índice | Tarefa                                                 | Total de Horas | Custo        |
 |:------:|--------------------------------------------------------|----------------|--------------|
