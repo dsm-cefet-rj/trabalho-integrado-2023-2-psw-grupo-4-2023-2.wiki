@@ -1,5 +1,5 @@
 # EAP
-### imagem aqui
+![image](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-4-2023-2/assets/97644968/14dd4d1c-c4b4-4a13-b592-db188d6d190a)
 
 # Cronograma
 
