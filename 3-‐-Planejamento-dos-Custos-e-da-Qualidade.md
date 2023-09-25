@@ -1,3 +1,14 @@
+# Orçamento do projeto
+
+Levando em consideração os custos de desenvolvimento do projeto e uma margem de 25% para despesas imprevistas, compreendemos que o orçamento do projeto precisa ser de R$ 16.500, com a previsão dos custos de investimento inicial estando entre os valores de orçamento total apresentados na tabela abaixo.
+
+| Margem | Orçamento Total | Orçamento Planejamento | Orçamento Execução |
+|--------|-----------------|------------------------|--------------------|
+| 0%     | R$ 13.200,00    | R$ 2.850,00            | R$ 10.350,00       |
+| 25%    | R$ 16.500,00    | R$ 3.562,50            | R$ 12.937,50       |
+
+***
+
 # Plano de Custos
 
 [Consulte a planilha de plano de custos](https://cefetrjbr-my.sharepoint.com/:x:/r/personal/10643910794_cefet-rj_br/_layouts/15/Doc.aspx?sourcedoc=%7B15622213-1184-4FD8-AE57-57230DFD2947%7D&file=Planejamento%20LeiaMais.xlsx&action=default&mobileredirect=true) para mais detalhes e melhor visualização.
@@ -86,14 +97,7 @@
 |  E6.2  | Margem do Cronograma                                   |       80       | R$ 1.200,00  |
 |        |                                                        |     Total:     | R$ 13.200,00 |
 
-# Orçamento do projeto
-
-Levando em consideração os custos de desenvolvimento do projeto e uma margem de 25% para despesas imprevistas, compreendemos que o orçamento do projeto precisa ser de R$ 16.500, com a previsão dos custos de investimento inicial estando entre os valores de orçamento total apresentados na tabela abaixo.
-
-| Margem | Orçamento Total | Orçamento Planejamento | Orçamento Execução |
-|--------|-----------------|------------------------|--------------------|
-| 0%     | R$ 13.200,00    | R$ 2.850,00            | R$ 10.350,00       |
-| 25%    | R$ 16.500,00    | R$ 3.562,50            | R$ 12.937,50       |
+***
 
 # Plano de Qualidade
 Toda a responsabilidade de testes será dividida entre os gestores para garantir uma supervisão mais detalhada e pontual no back end e das funcionalidades.  
