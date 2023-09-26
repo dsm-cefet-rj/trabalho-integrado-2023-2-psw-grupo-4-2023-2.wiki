@@ -6,8 +6,6 @@
 | Adicionar livro (Lista)| R       |         |        | U       |  
 | Remover livro (Lista)  | R       |         |        | U       | 
 | Manter leitura         |         | CRUD    |        |         |
-| Adicionar autor        |         |         |        |         |
-| Adicionar gênero       |         |         |        |         |
 | Relatório do usuário   | R       | R       | R      |         |
 | Pesquisar livro        | R       |         | R      | R       |
 | Ler livro              | R       | CRU     | R      | R       |
@@ -19,9 +17,7 @@
 | Manter listas        |    X    |       X       | 
 | Adicionar livro      |         |       X       |  
 | Remover livro        |         |       X       | 
-| Manter leitura       |    X    |       X       |
-| Adicionar autor      |         |       X       |
-| Adicionar gênero     |         |       X       | 
+| Manter leitura       |    X    |       X       | 
 | Relatório do usuário |    X    |       X       |
 | Pesquisar livro      |    X    |       X       |
 | Ler livro            |    X    |       X       |
@@ -34,9 +30,7 @@
 5.  Adicionar livro  
 6.  Remover livro  
 7.  Manter livro  
-8.  Adicionar autor  
-9.  Adicionar gênero  
-10. Relatório do usuário  
+8. Relatório do usuário  
 
 # Responsabilidades por Entidade/Funcionalidade 
 * Livro - Responsável: Renan 
