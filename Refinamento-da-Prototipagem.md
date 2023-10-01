@@ -1,41 +1,33 @@
 # Matriz Matriz CRUD
-| Casos de uso           | Livro   | Leitura | Leitor | Lista   |
-| -----------------------| --------| --------|--------| --------|
-| Manter livro           | CRUD    |         |        |         |
-| Manter listas          | R       |         | RU     | CRUD    | 
-| Adicionar livro (Lista)| R       |         |        | U       |  
-| Remover livro (Lista)  | R       |         |        | U       | 
-| Manter leitura         |         | CRUD    |        |         |
-| Relatório do usuário   | R       | R       | R      |         |
-| Pesquisar livro        | R       |         | R      | R       |
-| Ler livro              | R       | CRU     | R      | R       |
+
+| Casos de uso         | Livro | Leitura | Leitor | Favoritos |
+| -------------------- | ----- | ------- | ------ | --------- |
+| Ler livro            |   R   |   CRU   |        |           |
+| Manter leitura       |   R   |   CRUD  |   R    |           | 
+| Pesquisar livro      |   R   |         |        |     R     |
+| Exibir favoritos     |   R   |         |        |           |
+| Adicionar favorito   |   R   |         |   R    |     U     |
+| Remover favorito     |   R   |         |   R    |     U     |
+| Adicionar leitor     |       |         |   C    |     C     |
+| Alterar leitor       |       |         |   U    |           |
+| Exibir leitor        |       |         |   R    |           |
+| Relatório do usuário |   R   |    R    |   R    |           |
 
 # Matriz Perfil X Funcionalidade
-| Funcionalidade       | Usuário | Administrador |
-| -------------------- | ------- | ------------- |
-| Manter listas        |    X    |       X       | 
-| Adicionar livro      |         |       X       |  
-| Remover livro        |         |       X       | 
-| Manter leitura       |    X    |       X       | 
-| Relatório do usuário |    X    |       X       |
-| Pesquisar livro      |    X    |       X       |
-| Ler livro            |    X    |       X       |
-
-
 
 | Funcionalidade       | Usuário | Administrador |
 | -------------------- | ------- | ------------- |
-| Manter listas        |    X    |       X       | 
-| Adicionar livro      |         |       X       |  
-| Remover livro        |         |       X       | 
+| Ler livro            |    X    |       X       |
 | Manter leitura       |    X    |       X       | 
+| Pesquisar livro      |    X    |       X       |  
+| Exibir favoritos     |    X    |       X       | 
+| Adicionar favorito   |    X    |       X       | 
+| Remover favorito     |    X    |       X       |
+| Adicionar leitor     |    X    |       X       |
+| Alterar leitor       |    X    |       X       |
+| Exibir leitor        |    X    |       X       |
 | Relatório do usuário |    X    |       X       |
-| Pesquisar livro      |    X    |       X       |
-| Ler livro            |    X    |       X       |
-| Ler livro            |    X    |       X       |
-| Ler livro            |    X    |       X       |
-| Ler livro            |    X    |       X       |
-| Ler livro            |    X    |       X       |
+
 
 # Priorização das funcionalidades
 1. Ler livro  
