@@ -13,7 +13,6 @@
 # Matriz Perfil X Funcionalidade
 | Funcionalidade       | Usuário | Administrador |
 | -------------------- | ------- | ------------- |
-| Manter livro         |         |       X       |
 | Manter listas        |    X    |       X       | 
 | Adicionar livro      |         |       X       |  
 | Remover livro        |         |       X       | 
@@ -21,6 +20,11 @@
 | Relatório do usuário |    X    |       X       |
 | Pesquisar livro      |    X    |       X       |
 | Ler livro            |    X    |       X       |
+| Exibir favoritos    |    X    |       X       |
+| Adicionar favorito       |    X    |       X       |
+| Remover favorito         |    X    |       X       |
+| Adicionar leitor          |    X    |       X       |
+| Adicionar leitor          |    X    |       X       |
 
 # Priorização das funcionalidades
 1. Ler livro  
@@ -36,7 +40,7 @@
 
 # Responsabilidades por Entidade/Funcionalidade 
 * Livro - Responsável: Renan 
-* Favoritos- Responsável: Davi 
+* Favoritos - Responsável: Davi 
 * Leitura - Responsável: Ana 
 * Leitor - Responsável: Thiago 
 
