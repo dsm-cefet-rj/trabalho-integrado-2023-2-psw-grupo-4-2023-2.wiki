@@ -23,18 +23,20 @@
 | Ler livro            |    X    |       X       |
 
 # Priorização das funcionalidades
-1.  Ler livro  
-2.  Manter leitura  
-3.  Pesquisar livro  
-4.  Manter listas  
-5.  Adicionar livro  
-6.  Remover livro  
-7.  Manter livro  
-8. Relatório do usuário  
+1. Ler livro  
+2. Manter leitura  
+3. Pesquisar livro 
+4. Exibir favoritos  
+5. Adicionar favorito  
+6. Remover favorito 
+7. Adicionar leitor
+8. Alterar leitor
+9. Exibir leitor
+10. Relatório do usuário  
 
 # Responsabilidades por Entidade/Funcionalidade 
 * Livro - Responsável: Renan 
-* Lista - Responsável: Davi 
+* Favoritos- Responsável: Davi 
 * Leitura - Responsável: Ana 
 * Leitor - Responsável: Thiago 
 
