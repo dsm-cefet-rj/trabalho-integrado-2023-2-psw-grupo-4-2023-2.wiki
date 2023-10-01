@@ -20,11 +20,22 @@
 | Relatório do usuário |    X    |       X       |
 | Pesquisar livro      |    X    |       X       |
 | Ler livro            |    X    |       X       |
-| Exibir favoritos    |    X    |       X       |
-| Adicionar favorito       |    X    |       X       |
-| Remover favorito         |    X    |       X       |
-| Adicionar leitor          |    X    |       X       |
-| Adicionar leitor          |    X    |       X       |
+
+
+
+| Funcionalidade       | Usuário | Administrador |
+| -------------------- | ------- | ------------- |
+| Manter listas        |    X    |       X       | 
+| Adicionar livro      |         |       X       |  
+| Remover livro        |         |       X       | 
+| Manter leitura       |    X    |       X       | 
+| Relatório do usuário |    X    |       X       |
+| Pesquisar livro      |    X    |       X       |
+| Ler livro            |    X    |       X       |
+| Ler livro            |    X    |       X       |
+| Ler livro            |    X    |       X       |
+| Ler livro            |    X    |       X       |
+| Ler livro            |    X    |       X       |
 
 # Priorização das funcionalidades
 1. Ler livro  
