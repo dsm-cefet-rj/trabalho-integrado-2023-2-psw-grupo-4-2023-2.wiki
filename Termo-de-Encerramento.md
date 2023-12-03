@@ -6,18 +6,18 @@
 * **Fim do projeto:** 05-12-2023
 * **Data de submissão do termo:** 04-12-2023
 
-**Desenvolvedores:**  
-Ana Clara da Costa Souza  
-Davi Macedo da Fonseca  
-Renan Alves Lima  
-Thiago Conceição de Souza  
+**Desenvolvedores:**
+* Ana Clara da Costa Souza  
+* Davi Macedo da Fonseca  
+* Renan Alves Lima  
+* Thiago Conceição de Souza  
 
 
-**Gestores:**  
-Isabelle Machado Rodrigues de Figueiredo  
-Rafael Henrique Elias Dias  
-Vitória de Moraes Simões Brito  
-João Vitor Veloso dos Santos  
+**Gestores:**
+* Isabelle Machado Rodrigues de Figueiredo  
+* Rafael Henrique Elias Dias  
+* Vitória de Moraes Simões Brito  
+* João Vitor Veloso dos Santos  
 
 ***
 
@@ -27,11 +27,10 @@ João Vitor Veloso dos Santos
 Esse relatório de encerramento do projeto é o último documento do projeto e seu propósito é informar às partes interessadas os resultados atingidos, assim como sinalizar as boas e más práticas encontradas durante o desenvolvimento.
 
 ### Objetivos
-* Release any remaining budget for the project 
-* Validate the milestones and success of the project 
-* Confirm outstanding issues, risks, and recommendations 
-* Outline tasks and activities required to close the project 
-* Identify project highlights and best practices for future projects 
+* Validar os marcos do projeto
+* Confirmar o sucesso do projeto
+* Identificar e confirmar problemas, riscos e recomendações
+* Identificar pontos positivos e negativos para projetos futuros
 
 ## Métricas de Sucesso
 
