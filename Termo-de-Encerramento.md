@@ -6,18 +6,18 @@
 * **Fim do projeto:** 05-12-2023
 * **Data de submissão do termo:** 04-12-2023
 
-**Desenvolvedores:**
-Ana Clara da Costa Souza
-Davi Macedo da Fonseca
-Renan Alves Lima
-Thiago Conceição de Souza
+**Desenvolvedores:**  
+Ana Clara da Costa Souza  
+Davi Macedo da Fonseca  
+Renan Alves Lima  
+Thiago Conceição de Souza  
 
 
-**Gestores:**
-Isabelle Machado Rodrigues de Figueiredo
-Rafael Henrique Elias Dias
-Vitória de Moraes Simões Brito
-João Vitor Veloso dos Santos
+**Gestores:**  
+Isabelle Machado Rodrigues de Figueiredo  
+Rafael Henrique Elias Dias  
+Vitória de Moraes Simões Brito  
+João Vitor Veloso dos Santos  
 
 ***
 
