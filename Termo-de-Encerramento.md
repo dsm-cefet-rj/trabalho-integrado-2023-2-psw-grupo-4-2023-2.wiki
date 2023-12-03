@@ -44,6 +44,11 @@ Esse relatório de encerramento do projeto é o último documento do projeto e s
 
 | Item | Custo Estimado | Custo Real | Resultado |
 | ---- | -------------- | ---------- | --------- |
+| Termo de Abertura | | R$ 850,00 | |
+| Planejamento | | R$ 1225,00 | |
+| Planejamento | | R$ 1225,00 | |
+| Planejamento | | R$ 1225,00 | |
+
 
 
 ### Performance do Cronograma
