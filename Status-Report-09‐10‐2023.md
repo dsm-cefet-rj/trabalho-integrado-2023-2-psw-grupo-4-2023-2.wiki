@@ -5,7 +5,6 @@
 * Fim do projeto: 05-12-2023
 * Data do Status Report: 09-10-2023
 * Estado do Projeto: Atrasado
-* Project Trend: Em risco
 
 ***
 
