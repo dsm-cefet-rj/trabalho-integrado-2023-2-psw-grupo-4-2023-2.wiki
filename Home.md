@@ -3,6 +3,12 @@ Bem vindo à página principal da Wiki do projeto.
 
 ***
 
+Wiki gerida por:
+Isabelle Machado Rodrigues
+João Vitor Veloso dos Santos
+Vitória de Moraes Simões
+Rafael Henrique Elias Dias
+
 **Navegue pela barra de navegação à direita.**
 
 ### Tópicos Comuns:
