@@ -45,24 +45,29 @@ Esse relatório de encerramento do projeto é o último documento do projeto e s
 | Item | Custo Estimado | Custo Real | Resultado |
 | ---- | -------------- | ---------- | --------- |
 | Gerência do Projeto | - | - | - |
-| Termo de Abertura | R$ 850,00 | R$ 850,00 | |
-| Planejamento | R$ 750,00 | R$ 1 225,00 | |
-| Monitoramento e Controle| R$ 450,00 | R$ 450,00 | |
-| Encerramento do Projeto| R$ 800,00 | R$ 950,00 | |
+| Termo de Abertura | R$ 850,00 | R$ 850,00 | 👍  |
+| Planejamento | R$ 750,00 | R$ 1 225,00 | 👎  |
+| Monitoramento e Controle| R$ 450,00 | R$ 450,00 | 👍  |
+| Encerramento do Projeto| R$ 800,00 | R$ 950,00 | 👎  |
 | Execução do Projeto | - | - | - |
-| Definição do sistema | R$ 420,00 | R$ 420,00 | |
-| Refinamento dos requisitos | R$ 60,00 | R$ 60,00 | |
-| Prototipagem e Componentização Frontend | R$ 3 600,00 | R$ 3 600,00 | |
-| Rotas e Polimento do Frontend | R$ 1 050,00 | R$ 1845,00 | |
-| API Backend| R$ 1 320,00 | R$ 3 000,00 | |
-| Banco de Dados | R$ 780,00 | R$ 1080,00 | |
-| Autenticação Backend | R$ 1 080,00 | R$ 1680,00 | |
-| Testes e Avaliação | R$ 600,00 | R$ 900,00 | |
+| Definição do sistema | R$ 420,00 | R$ 420,00 | 👍  |
+| Refinamento dos requisitos | R$ 60,00 | R$ 60,00 | 👍  |
+| Prototipagem e Componentização Frontend | R$ 3 600,00 | R$ 3 600,00 | 👍  |
+| Rotas e Polimento do Frontend | R$ 1 050,00 | R$ 1845,00 | 👎  |
+| API Backend| R$ 1 320,00 | R$ 3 000,00 | 👎  |
+| Banco de Dados | R$ 780,00 | R$ 1080,00 | 👎  |
+| Autenticação Backend | R$ 1 080,00 | R$ 1680,00 | 👎  |
+| Testes e Avaliação | R$ 600,00 | R$ 900,00 | 👎  |
 
 ### Performance do Cronograma
 
+![Performance do Cronograma_pages-to-jpg-0001](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-4-2023-2/assets/74609193/5012a8ed-396e-46d6-a925-e5529085dd41)
+![Performance do Cronograma_pages-to-jpg-0002](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-4-2023-2/assets/74609193/ffe51239-2e28-41bf-80bf-daf9865b8548)
+![Performance do Cronograma_pages-to-jpg-0003](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-4-2023-2/assets/74609193/7e7cb2be-61a2-4d7c-8f21-656bb7aec57b)
+
 
 ### Performance da Qualidade
+
 
 
 ### Satisfação dos Clientes
@@ -101,7 +106,11 @@ Compreender a equipe permitiu atribuir tarefas alinhadas com as características
 
 ### Próximos Passos
 
+
+
 ### Informações Adicionais
+
+
 
 ## Status Report 30/11/2023
 
@@ -154,9 +163,8 @@ Compreender a equipe permitiu atribuir tarefas alinhadas com as características
 
 ***
 
-### Cronograma
-![Performance do Cronograma_pages-to-jpg-0001](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-4-2023-2/assets/74609193/3ff76236-8374-4b85-89c4-c793ac1f0380)
+### Cronograma Status Report 30-11-2023
 
-![Performance do Cronograma_pages-to-jpg-0002](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-4-2023-2/assets/74609193/25cde399-052d-4f71-b2d5-57406100906e)
+![Status Report Encerramento_page-0001](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-4-2023-2/assets/74609193/b2c5203e-567f-4a62-bb22-12ca80b1e43f)
 
-![Performance do Cronograma_pages-to-jpg-0003](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-4-2023-2/assets/74609193/c43a9e08-972b-4348-bf6e-eaa8d17489df)
+![Status Report Encerramento_page-0002](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-4-2023-2/assets/74609193/f75c6844-083c-4fbf-a640-69f98a5577ca)
