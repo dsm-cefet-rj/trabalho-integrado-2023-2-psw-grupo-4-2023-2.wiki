@@ -40,16 +40,23 @@ Esse relatório de encerramento do projeto é o último documento do projeto e s
 | Teste | Verificar funcionalidades. | Usabilidade geral do site | Testes foram feitos de forma periodica na plataforma, para aumentar a segurança e usabilidade. |
 | Interface | Manter uma interface de facil entendimento | Clareza e facilidade da plataforma | O resultado final saiu como esperado |
 
-### Performance do Orçamento
+### Performance do Orçamento em Marcos-Chave
 
 | Item | Custo Estimado | Custo Real | Resultado |
 | ---- | -------------- | ---------- | --------- |
+| Gerência do Projeto | - | - | - |
 | Termo de Abertura | | R$ 850,00 | |
-| Planejamento | | R$ 1225,00 | |
-| Planejamento | | R$ 1225,00 | |
-| Planejamento | | R$ 1225,00 | |
-
-
+| Planejamento | | R$ 1 225,00 | |
+| Monitoramento e Controle| | R$ 450,00 | |
+| Encerramento do Projeto| | R$ 950,00 | |
+| Execução do Projeto | - | - | - |
+| Definição do sistema | | R$ 420,00 | |
+| Refinamento dos requisitos | | R$ 60,00 | |
+| Prototipagem e Componentização Frontend | | R$ 3 600,00 | |
+| Rotas e Polimento do Frontend | | R$ 1845,00 | |
+| API Backend| | R$ 3 000,00 | |
+| Banco de Dados | | R$ 1080,00 | |
+| Autenticação Backend | | R$ 1680,00 | |
 
 ### Performance do Cronograma
 
