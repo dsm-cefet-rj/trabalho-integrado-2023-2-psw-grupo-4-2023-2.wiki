@@ -5,9 +5,9 @@ Bem vindo à página principal da Wiki do projeto.
 
 Wiki gerida por:<br>
 Isabelle Machado Rodrigues de Figueiredo<br>
+João Vitor Veloso dos Santos<br>
 Rafael Henrique Elias Dias<br>
 Vitória de Moraes Simões Brito<br>
-João Vitor Veloso dos Santos<br>
 
 **Navegue pela barra de navegação à direita.**
 
