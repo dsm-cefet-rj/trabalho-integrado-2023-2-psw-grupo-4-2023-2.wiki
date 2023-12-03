@@ -68,7 +68,10 @@ Esse relatório de encerramento do projeto é o último documento do projeto e s
 
 ### Performance da Qualidade
 
-
+| Planejamento | Acompanhamento |
+| ------------ | -------------- |
+| Teste diretamente no software | Conforme Expectativa |
+| Reuniões de Acompanhamento Semanal | Conforme Expectativa |
 
 ### Satisfação dos Clientes
 | Tópico | Observações |
@@ -90,13 +93,13 @@ A interação entre as equipes transcorreu de maneira positiva; diversos questio
 
 | Risco | Identificado | Mitigado |
 | ----- | ------------ | -------- |
-| Falta de experiência com as ferramentas necessárias, ocasionando atrasos | Risco nao ocorreu                                        | Risco nao ocorreu|
+| Falta de experiência com as ferramentas necessárias, ocasionando atrasos | A maioria dos frameworks eram novidade para os integrantes | Pesquisas de documentação e cursos com razoável antecedência |
 |  Necessidade de trabalhar com ferramentas pagas | Risco nao ocorreu                                        | Risco nao ocorreu |
 | Concorrência com empresas do mesmo ramo já consolidadadas no mercado.       | Empresas como kindles poderiam atrapalhar o crescimento. | Combinação de inovação  e preços competitivos para conquistar destaque no mercado. |
 | Regulamentações governamentais | Risco nao ocorreu | Risco nao ocorreu |
 | Ataques cibernéticos| Risco nao ocorreu| Risco nao ocorreu|
 | Falta de comunicaçao necessária entre todas as partes envolvidas no projeto |Risco nao ocorreu| Risco nao ocorreu|
-| Conflito de interesse entre gerentes e desenvolvedores de software          | Risco nao ocorreu                                        | Risco nao ocorreu |
+| Conflito de interesse entre gerentes e desenvolvedores de software | Risco nao ocorreu | Risco nao ocorreu |
 
 ### Lições Aprendidas
 
@@ -166,5 +169,4 @@ Compreender a equipe permitiu atribuir tarefas alinhadas com as características
 ### Cronograma Status Report 30-11-2023
 
 ![Status Report Encerramento_page-0001](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-4-2023-2/assets/74609193/b2c5203e-567f-4a62-bb22-12ca80b1e43f)
-
 ![Status Report Encerramento_page-0002](https://github.com/dsm-cefet-rj/trabalho-integrado-2023-2-psw-grupo-4-2023-2/assets/74609193/f75c6844-083c-4fbf-a640-69f98a5577ca)
