@@ -53,14 +53,38 @@ Esse relatório de encerramento do projeto é o último documento do projeto e s
 
 
 ### Satisfação dos Clientes
+| Tópico | Observações |
+| ------ | ----------- |
+| Orçamento | Acima do planejado |
+| Cronograma | Atrasado em comparação ao planejado |
+| Escopo | Atende às expectativas do projeto |
+| Qualidade | Atende às expectativas do projeto |
+| Comunicação | Frequência foi satisfatória |
+| Geral | Atende às expectativas, embora fora do orçamento e do tempo planejado |
 
 ## Encerramento do Projeto
 
 ### Gestão de Comunicação
 
+A interação entre as equipes transcorreu de maneira positiva; diversos questionamentos foram solucionados de maneira eficaz através do WhatsApp, enquanto as reuniões no Teams transcorreram de modo coeso e satisfatório para ambas as equipes. Alem de tambem usarmos o Trello como ferramenta de ajuda. 
+
 ### Gestão de Risco
 
+| Risco | Identificado | Mitigado |
+| ----- | ------------ | -------- |
+| Falta de experiência com as ferramentas necessárias, ocasionando atrasos | Risco nao ocorreu                                        | Risco nao ocorreu|
+|  Necessidade de trabalhar com ferramentas pagas | Risco nao ocorreu                                        | Risco nao ocorreu |
+| Concorrência com empresas do mesmo ramo já consolidadadas no mercado.       | Empresas como kindles poderiam atrapalhar o crescimento. | Combinação de inovação  e preços competitivos para conquistar destaque no mercado. |
+| Regulamentações governamentais | Risco nao ocorreu | Risco nao ocorreu |
+| Ataques cibernéticos| Risco nao ocorreu| Risco nao ocorreu|
+| Falta de comunicaçao necessária entre todas as partes envolvidas no projeto |Risco nao ocorreu| Risco nao ocorreu|
+| Conflito de interesse entre gerentes e desenvolvedores de software          | Risco nao ocorreu                                        | Risco nao ocorreu |
+
 ### Lições Aprendidas
+
+Ao enfrentarmos desafios iniciais, a ideia do projeto parecia não tão rentável. Contudo, a colaboração efetiva da equipe na ideia do projeto resultou na entrega de um produto de alta qualidade. O sucesso foi impulsionado pela ênfase na comunicação clara e no uso de mecanismos de feedback, proporcionando uma transição suave na entrega final do produto. Apesar da inicial falta de clareza nas atribuições da equipe, o entendimento aprimorado das dinâmicas individuais resultou em um processo mais preciso. Assim, a comunicação contínua assegurou a clareza nos requisitos, evitando desentendimentos entre expectativas e entregas efetivas.
+
+Compreender a equipe permitiu atribuir tarefas alinhadas com as características individuais, otimizando as contribuições de cada membro. Em situações desafiadoras, como entender o status da construção, focamos em resolver desafios para aprimorar continuamente nosso processo. Nessas situações, aprendemos que o autocontrole e a paciência são essenciais para lidar com frustrações. Também nos deu a visão que mesmo com diferenças de habilidade, a vontade de aprender e a determinação compartilhada permitiram que todos adquirissem as competências necessárias para entregar resultados de qualidade. Cada desafio ao longo do caminho foi considerado valioso para melhorar nossos processos no projeto e no futuro.
 
 ### Próximos Passos
 
