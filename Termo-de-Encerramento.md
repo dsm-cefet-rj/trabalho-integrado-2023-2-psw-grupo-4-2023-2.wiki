@@ -109,11 +109,11 @@ A pouca experiência da equipe com desenvolvimento web e gestão de projetos aca
 
 Compreender a equipe (de PSW) permitiu atribuir tarefas alinhadas com as características individuais, melhorando a contribuições de cada membro para o projeto. Em situações desafiadoras, como a falta de um tempo livre em comum entre todos para fazermos reuniões, focamos em planejar tarefas nas quais todos conseguissem fazer e tentar achar entremeios de comunicação não-oficial (como nos corredores do CEFET entre uma aula e outra). Nessas situações, aprendemos que a resiliência e a flexibilidade é uma ótima aliada para a gestão. Também, nos deu a visão que mesmo com diferenças de habilidade, a vontade de aprender e a determinação compartilhada permitiram que todos adquirissem as competências necessárias para entregar resultados satisfatórios. Cada desafio ao longo do caminho foi considerado valioso para melhorar nosso projeto e em possíveis projetos futuro.
 
-### Informações Adicionais
+## Informações Adicionais
 
 Último status report elaborado, para levantar as informações do encerramento.
 
-## Status Report 30/11/2023
+### Status Report 30/11/2023
 
 ### Informações Gerais
 
