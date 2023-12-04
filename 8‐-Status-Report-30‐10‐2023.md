@@ -18,23 +18,23 @@
 * O projeto está sendo desenvolvido em paralelo em múltiplas branches e isso pode se provar de difícil integração
 
 **Observações de Comunicação**
-* Os desenvolvedors não levantaram nenhuma questão quanto a atualizações de escopo ou desafios do projeto.
+* Os desenvolvedores não levantaram nenhuma questão quanto a atualizações de escopo ou desafios do projeto.
 
 ***
 
-## Stakeholders
+## Partes Interessadas
 
 | Participantes        | Não Informado | Resistente | Neutro | Dá Apoio | Lidera |
 | -------------------- | ------------- | ---------- | ------ | -------- | ------ |
-| Diogo (Prof)         |     C D       |            |        |          |        |
-| Isabelle (Gerência)  |               |            |        |          |    C D |
+| Diogo (Prof)         |               |            |        |   C D    |        |
+| Isabelle (Gerência)  |               |            |        |          |   C D  |
 | João V (Gerência)    |               |            |  C D   |          |        |
-| Rafael H. (Gerência) |               |            |        |   C D    |        |
+| Rafael H. (Gerência) |               |            |        |          |   C D  |
 | Vitória (Gerência)   |               |            |  C D   |          |        |
 | Renan L (PSW)        |               |            |        |          |   C D  |
-| Ana Clara (PSW)      |               |            |        |     C D  |        |
-| Davi Macedo (PSW)    |               |            |        |     C D  |        |
-| Thiago S (PSW)       |               |            |C D     |          |        |
+| Ana Clara (PSW)      |               |            |        |   C D    |        |
+| Davi Macedo (PSW)    |               |            |        |   C D    |        |
+| Thiago S (PSW)       |               |            |  C D   |          |        |
 
 ***
 
