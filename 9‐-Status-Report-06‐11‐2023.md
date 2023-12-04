@@ -27,9 +27,9 @@
 | Participantes        | Não Informado | Resistente | Neutro | Dá Apoio | Lidera |
 | -------------------- | ------------- | ---------- | ------ | -------- | ------ |
 | Diogo (Prof)         |               |            |        |     C D  |        |
-| Isabelle (Gerência)  |               |            |        |          |    C D |
+| Isabelle (Gerência)  |               |            |        |          |   C D  |
 | João V (Gerência)    |               |            |  C D   |          |        |
-| Rafael H. (Gerência) |               |            |   C    |     D    |        |
+| Rafael H. (Gerência) |               |            |        |          |   C D  |
 | Vitória (Gerência)   |               |            |  C D   |          |        |
 | Renan L (PSW)        |               |            |        |          |   C D  |
 | Ana Clara (PSW)      |               |            |   C    |       D  |        |
