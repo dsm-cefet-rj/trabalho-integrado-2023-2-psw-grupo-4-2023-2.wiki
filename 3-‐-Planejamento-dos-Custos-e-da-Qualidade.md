@@ -114,9 +114,9 @@ O principal objetivo de qualidade para um website de aluguel de livros online é
 
 ## Processos de Qualidade
 
-### Durante o desenvolvimento do software, os processos de qualidade serão divididos entre revisões e testes:
+Durante o desenvolvimento do software, os processos de qualidade serão divididos entre revisões e testes:
 
-*Iremos revisar e testar as funcionalidades planejadas, como registro, login, assinatura, pesquisa e download de livros.
+* Iremos revisar e testar as funcionalidades planejadas, como registro, login, assinatura, pesquisa e download de livros.
 
 * Iremos monitorar o desempenho do software, para que o tempo de carregamento de páginas e downloads seja rápido, mesmo sob alta carga de tráfego. 
 
