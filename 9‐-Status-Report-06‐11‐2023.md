@@ -22,7 +22,7 @@
 
 ***
 
-## Stakeholders
+## Partes Interessadas
 
 | Participantes        | Não Informado | Resistente | Neutro | Dá Apoio | Lidera |
 | -------------------- | ------------- | ---------- | ------ | -------- | ------ |
