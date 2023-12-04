@@ -45,19 +45,19 @@ Esse relatório de encerramento do projeto é o último documento do projeto e s
 | Item | Custo Estimado | Custo Real | Resultado |
 | ---- | -------------- | ---------- | --------- |
 | Gerência do Projeto | - | - | - |
-| Termo de Abertura | R$ 850,00 | R$ 850,00 | 👍  |
-| Planejamento | R$ 750,00 | R$ 1 225,00 | 👎  |
-| Monitoramento e Controle| R$ 450,00 | R$ 450,00 | 👍  |
-| Encerramento do Projeto| R$ 800,00 | R$ 950,00 | 👎  |
+| Termo de Abertura | R$ 850,00 | R$ 850,00 | :white_check_mark:  |
+| Planejamento | R$ 750,00 | R$ 1 225,00 | :x:  |
+| Monitoramento e Controle| R$ 450,00 | R$ 450,00 | :white_check_mark:  |
+| Encerramento do Projeto| R$ 800,00 | R$ 950,00 | :x:  |
 | Execução do Projeto | - | - | - |
-| Definição do sistema | R$ 420,00 | R$ 420,00 | 👍  |
-| Refinamento dos requisitos | R$ 60,00 | R$ 60,00 | 👍  |
-| Prototipagem e Componentização Frontend | R$ 3 600,00 | R$ 3 600,00 | 👍  |
-| Rotas e Polimento do Frontend | R$ 1 050,00 | R$ 1845,00 | 👎  |
-| API Backend| R$ 1 320,00 | R$ 3 000,00 | 👎  |
-| Banco de Dados | R$ 780,00 | R$ 1080,00 | 👎  |
-| Autenticação Backend | R$ 1 080,00 | R$ 1680,00 | 👎  |
-| Testes e Avaliação | R$ 600,00 | R$ 900,00 | 👎  |
+| Definição do sistema | R$ 420,00 | R$ 420,00 | :white_check_mark:  |
+| Refinamento dos requisitos | R$ 60,00 | R$ 60,00 | :white_check_mark:  |
+| Prototipagem e Componentização Frontend | R$ 3 600,00 | R$ 3 600,00 | :white_check_mark:  |
+| Rotas e Polimento do Frontend | R$ 1 050,00 | R$ 1845,00 | :x:  |
+| API Backend| R$ 1 320,00 | R$ 3 000,00 | :x:  |
+| Banco de Dados | R$ 780,00 | R$ 1080,00 | :x:  |
+| Autenticação Backend | R$ 1 080,00 | R$ 1680,00 | :x:  |
+| Testes e Avaliação | R$ 600,00 | R$ 900,00 | :x:  |
 
 ### Performance do Cronograma
 
