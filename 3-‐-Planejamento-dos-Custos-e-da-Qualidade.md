@@ -100,42 +100,32 @@ Levando em consideração os custos de desenvolvimento do projeto e uma margem d
 ***
 
 # Plano de Qualidade
-Toda a responsabilidade de testes será dividida entre os gestores para garantir uma supervisão mais detalhada e pontual no back end e das funcionalidades.  
-
-Ademais, todos os gestores ficarão responsáveis por testar as funcionalidades principais do projeto, como a tela responsiva, a leitura em PDF e EPUB, o cadastro e o sistema de assinaturas. Ao ser encontrado algum tipo de problema, será encaminhada aos desenvolvedores para pedir a resolução dele.  
-
-Reuniões em plataformas on-lines serão realizadas para garantir o andamento devido do projeto, pontuar problemas, verificar se o comportamento do software está sendo o esperado e discutir metas.
+Todos os gestores ficarão responsáveis por testar as funcionalidades principais do projeto, como a tela responsiva, a leitura em PDF e EPUB, o cadastro e o sistema de assinaturas. Ao ser encontrado algum tipo de problema, será encaminhada aos desenvolvedores para pedir a resolução dele. 
 
 ## Objetivo
- O principal objetivo de qualidade é proporcionar uma experiência de usuário intuitiva e eficiente, assegurando que os clientes possam navegar facilmente, encontrar uma ampla variedade de livros, realizar transações seguras, garantir um desempenho rápido e acessibilidade, além de fornecer um sistema de feedback e suporte eficaz para os usuários. O website também deve buscar constantemente melhorias e inovações para atender às necessidades em constante evolução dos leitores online. 
+O principal objetivo de qualidade para um website de aluguel de livros online é proporcionar uma experiência de usuário intuitiva e eficiente, assegurando que os clientes possam navegar facilmente, encontrar uma ampla variedade de livros, realizar transações seguras, garantir um desempenho rápido e acessibilidade, além de fornecer um sistema de feedback e suporte eficaz para os usuários. O website também deve buscar constantemente melhorias e inovações para atender às necessidades em constante evolução dos leitores online.
 
 ## Ferramentas
 * Comunicação entre as partes (Microsoft Teams e WhatsApp)
 * Software para a gerencia do projeto (Project Libre)
 * Software para programação (Visual Studio Code)
 * Repositório Online (GitHub)
+* Banco de Dados (Mongo DB)
 
 ## Processos de Qualidade
 
-### Testes de Usabilidade
-* Iremos conduzir testes de usabilidade, agindo como nossos usuários, para garantir que a navegação e a assinatura sejam intuitivas e fáceis de usar. 
+### Durante o desenvolvimento do software, os processos de qualidade serão divididos entre revisões e testes:
 
-### Testes Funcionais: 
-* Iremos garantir que todas as funcionalidades, como registro, login, assinatura, pesquisa e download de livros, estejam funcionando perfeitamente conforme as funções forem implementadas, e, também, suas "subáreas", como redefinição de senha e/ou e-mail. 
+*Iremos revisar e testar as funcionalidades planejadas, como registro, login, assinatura, pesquisa e download de livros.
 
-### Testes de Compatibilidade: 
+* Iremos monitorar o desempenho do software, para que o tempo de carregamento de páginas e downloads seja rápido, mesmo sob alta carga de tráfego. 
+
 * O software deve ser compatível com diversos navegadores e dispositivos, para garantir uma experiência consistente em qualquer plataforma. 
 
-### Testes de Desempenho: 
-* Iremos monitorar o desempenho do software, garantindo que o tempo de carregamento de páginas e downloads seja rápido, mesmo sob alta carga de tráfego. 
-
-### Testes de Segurança: 
 * Implementaremos medidas de segurança para proteger a privacidade e os dados dos usuários. 
 
-### Testes de Conteúdo: 
 * Verificaremos constantemente a qualidade e a formatação dos livros digitais para oferecer conteúdo de alta qualidade e sem erros. 
 
-### Testes de Processo de Assinatura: 
 * Avaliamos todo o processo de assinatura, desde o registro até o pagamento, para garantir que seja simples e sem problemas. Assim, também, como seu cancelamento.  
 
 Todo cronograma será estritamente seguido, contudo, caso necessário, iremos incluir horas extras para melhorias ou cuidar de bugs que possam aparecer.
