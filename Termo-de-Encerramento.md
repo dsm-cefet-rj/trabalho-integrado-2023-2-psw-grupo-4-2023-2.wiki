@@ -107,13 +107,10 @@ Ao enfrentarmos desafios iniciais, a ideia do projeto parecia não tão rentáve
 
 Compreender a equipe permitiu atribuir tarefas alinhadas com as características individuais, otimizando as contribuições de cada membro. Em situações desafiadoras, como entender o status da construção, focamos em resolver desafios para aprimorar continuamente nosso processo. Nessas situações, aprendemos que o autocontrole e a paciência são essenciais para lidar com frustrações. Também nos deu a visão que mesmo com diferenças de habilidade, a vontade de aprender e a determinação compartilhada permitiram que todos adquirissem as competências necessárias para entregar resultados de qualidade. Cada desafio ao longo do caminho foi considerado valioso para melhorar nossos processos no projeto e no futuro.
 
-### Próximos Passos
-
-
 
 ### Informações Adicionais
 
-
+Último status report elaborado, para levantar as informações do encerramento.
 
 ## Status Report 30/11/2023
 
